@@ -1,0 +1,133 @@
+.tmm_section>.container{
+    margin-top: 6em;
+    margin-bottom: 6em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tmm_section>.container strong{
+    font-weight: 600;
+    color: #666;
+}
+.tmm_section>.container h2{
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 1.4em;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin: 0 0 1.5em 0;
+    line-height: 1.75em;
+    color: #888;
+}
+.cards_conatiner{
+    display: flex;
+    gap: 3em;
+    padding: 10px;
+}
+.card{
+    width: 33.33333%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.content_section{
+    text-align: center;
+}
+.image_section img{
+    width: 100%;
+    margin: 0 0 3.5em 0;
+    border: solid 6px #ebebeb !important;
+}
+.content_section h3{
+    font-size: 0.85em;
+    letter-spacing: 2px;
+    margin: 0 0 1.25em 0;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #888;
+}
+.content_section p{
+    font-size: 0.9em;
+}
+.content_section a{
+    color: #666;
+    text-decoration: none;
+    border-bottom: solid 1px #ddd;
+}
+.tmm{
+    width: 100%;
+    padding: 50px 0 0 50px;
+    text-align: center;
+    margin-top: 1.25em;
+    margin-bottom: 2em;
+}
+.tmm a{
+    text-decoration: none;
+    background: #ed786a;
+    color: #fff !important;
+    text-transform: uppercase;
+    border-radius: 4px;
+    box-shadow: 0.125em 0.175em 0 0 rgba(0, 0, 0, 0.125);
+    font-weight: 600;
+    font-size: 0.7em;
+    letter-spacing: 2px;
+    padding: 1.5em 3em;
+    width: 25%;
+}
+.fa-file{
+    color: (255, 255, 255, 0.5);
+}
+/* hover effects */
+.content_section p a:hover{
+    color: #ed786a;
+    border: none;
+}
+/* quote section */
+.quote_section{
+    background: #fff;
+    color: #fff;
+    text-align: center;
+    border-top: solid 2px #e5e5e5;
+    border-bottom: solid 2px #e5e5e5;
+    box-shadow: inset 0px -8px 0px 0px #fff, inset 0px 8px 0px 0px #fff;    
+    background: url("../images/banner.jpeg");
+    background-size: cover;
+    padding: 10em 0;
+
+}
+.quote{
+    width: 68em;
+    margin: 0 auto;
+    position: relative;
+}
+.quote::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: -25px;
+    width: 35px;
+    height: 141px;
+    background: url("../images/bracket_l.png");
+    opacity: 0.15;
+    
+}
+.quote::after{
+    content: '';
+    position: absolute;
+    right: 0;
+    top: -22px;
+    width: 35px;
+    height: 141px;
+    background: url("../images/bracket_r.png");
+    opacity: 0.15;
+}
+.quote p{
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 1.7em;
+    line-height: 1.5em;
+    letter-spacing: 4px;
+    text-align: center;
+}

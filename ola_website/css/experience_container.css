@@ -1,0 +1,216 @@
+.experience_container{
+    margin-top: 12em;
+    background: rgb(241, 246, 233);
+    /* border: 2px solid aqua;*/
+    transform: skewY(-2deg); 
+    /* transform: skewY(2deg); */
+    padding: 152px 0;
+}
+.experience_container>.container{
+    transform: skewY(2deg);
+}
+.ec_heading>h4{
+    max-width: 50%;
+    text-align: left;
+    margin-top: -1px;
+}
+.post_container{
+    display: flex;
+    gap: 48px;
+    margin-bottom: 106px;
+}
+.pc_image_section{
+    max-width: 100%;
+    flex: 1.2;
+    height: 280px;
+}
+.pc_image_section>img{
+    max-width: 100%;
+    border-color: #ebebeb;
+    height: inherit;
+}
+.pc_content_section{
+    margin-top: -12px;
+    max-width: 100%;
+    flex: 1;
+}
+.trust{
+    display: flex;
+}
+.trust>p{
+    font-size: 22px;
+    color: #000000;
+    margin-right: 8px;
+    font-family: 'GentonaBook',sans-serif;
+}
+.trust>p+p{
+    font-family: 'GentonaBook',sans-serif;
+    color: #16AA51;
+    padding: 8px;
+    background: rgba(22, 170, 81, 0.1);
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+}
+.buy>p{
+    font-family: 'GentonaBook',sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #000000;
+    margin-top: -2px;
+    max-width: 300px;
+}
+.optns_container{
+    display: flex;
+    gap: 8px;
+    margin-top: -10px;
+}
+.optn{
+    display: flex;
+    flex-direction: column;
+    width: 128px;
+    gap: 15px;
+    text-align: left;
+    align-items: flex-start;
+}
+.optn>img{
+    max-width: 100%;
+    border-color: #ebebeb;
+    max-height: 58px;
+    margin-left: 0;
+}
+.optn>p{
+    font-size: 13px;
+    color: rgba(0, 0, 0, 0.86);
+    max-width: 100px;
+}
+/* insurance container */
+.insurance_container{
+    display: flex;
+    gap: 10px;
+}
+.ic_cont_conatiner{
+    text-align: left;
+    flex: 1;
+}
+.ic_cont_conatiner>p,.pc_contt>p{
+    font-family: 'GentonaBook',sans-serif;
+    font-size: 20px;
+    line-height: 28px;
+    color: #000;
+    margin-top: -4px;
+}
+.ic_cont_conatiner>p+p,.pc_contt>p+p{
+    font-size: 22px;
+    line-height: 32px;
+    color: #000000;
+    margin-top: 12px;
+    font-weight: 600;
+    max-width: 300px;
+    font-family: 'GentonaBook',sans-serif;
+}
+.ic_cont_conatiner>a,.diff_container>.container>a,.pc_contt>a{
+    background: none;
+    border-radius: 0px;
+    text-decoration: none;
+    letter-spacing: -0.02em;
+    color: #16AA51;
+    font-size: 20px;
+    font-family: 'GentonaBook',sans-serif;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 25px;
+    font-weight: 500;
+}
+.ic_img_section{
+    flex: 1.5;
+}
+.ic_img_conatiner{
+    display: grid;
+    justify-content: flex-end;
+    grid-template-columns: auto auto auto;
+    text-align: right;
+    grid-template-areas: 'myarea myarea myarea';
+    align-content: flex-start;
+    gap: 0 50px;
+}
+.ic_img_conatiner img{
+    max-width: 150px;
+    border-color: #ebebeb;
+}
+.ic_img_section>p{
+    width: 100%;
+    text-align: right;
+    margin: 24px 0px 0px;
+    color: rgb(0 0 0 / 70%);
+}
+/* different conatiner */
+.diff_container{
+    transform: skewY(-2deg);
+}
+.diff_container>.container{
+    transform: skewY(2deg);
+}
+.diff_container>.container>h5{
+    text-align: left;
+    margin-top: 3.5em;
+}
+.diff_content{
+    display: flex;
+    gap: 14px;
+    margin-top: -3.5em;
+}
+.diff_cont1{
+    flex: 1;
+    max-width: 100%;
+}
+.diff_cont1>p{
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: -0.01em;
+    color: #5c5c5c;
+}
+.diff_cont2{
+    flex: 1;
+    display: flex;
+    max-width: 100%;
+}
+.diff_cont2_c{
+    flex: 1;
+    padding-right: 70px;
+}
+.diff_cont2_c>p{
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: -0.01em;
+    color: #000000;
+    font-family: 'GentonaBook',sans-serif;
+    font-weight: 600;
+}
+.diff_cont2_c>p+p,.download>p{
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    color: #212026;
+    opacity: 0.64;
+    letter-spacing: -0.01em;
+    max-width: 15rem;
+    margin-top: -10px;
+}
+.diff_imgs{
+    display: flex;
+    gap: 14px;
+    margin-top: 2em;
+}
+.diff_imgs img{
+    max-width: 100%;
+}
+.diff_img1{
+    gap: 14px;
+    display: flex;
+    flex-direction: column;
+}

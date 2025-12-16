@@ -1,0 +1,33 @@
+@import url("./header.css");
+@import url("./hero.css");
+@import url("./cards.css");
+@import url("./context_post.css");
+@import url("./footer.css");
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Source Sans Pro', Arial, sans-serif;
+    font-size: 13pt;
+    line-height: 1.5em;
+    color: #676d79;
+    font-weight: 300;
+}
+ul {
+  list-style: none;
+}
+.container{
+    width: 70em;
+    margin: 0 auto;
+    /* border: 2px solid green; */
+}
+/* hover effects */
+.cs_image_section img:hover,.image_section img:hover,.img_cont img:hover{
+    opacity: 0.9;
+}
+.tmm a:hover,.cs_content_section>a:hover,.note>a:hover{
+    opacity: 0.9;
+}

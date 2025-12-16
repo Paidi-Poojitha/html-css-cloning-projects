@@ -1,0 +1,166 @@
+header{
+    background: #000;
+    position: relative;
+    top: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    min-height: 54px;
+}
+.navbar{
+    width: 1170px;
+    height: 72px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    cursor: pointer;
+}
+.logo span{
+    height: 32px;
+    width: 118px;
+    fill: #fff;
+}
+.navs ul{
+    display: flex;
+    align-items: center;
+}
+.navs ul li{
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    line-height: inherit;
+    letter-spacing: 0;
+    color: #fff;
+    padding: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.actions{
+    color: #d9dadc !important;
+}
+/* Premium Container */
+.premium_container{
+    background-color: rgb(180, 155, 200);
+    min-height: 480px;
+    padding: 25px 0px;
+}
+.premium_container>.container{
+    width: 1170px;
+    margin: 0px auto;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 72px;
+    padding-bottom: 72px;
+}
+.head h1{
+    line-height: 1.2;
+    margin: 0px;
+    padding: 0px;
+    font-size: 40px;
+    font-weight: 600;
+    max-width: 100%;
+}
+.cancel h2{
+    margin: 30px 0px;
+    font-size: 24px;
+    margin-bottom: 0px;
+    line-height: 1.5;
+    width: 100%;
+    font-weight: 400;
+    font-size: 24px;
+}
+.get_prem{
+    margin: 35px 0px 0px;
+}
+.get_prem a{
+    font-family: CircularSp-Arab,CircularSp-Hebr,CircularSp-Cyrl,CircularSp-Grek,CircularSp-Deva, sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    background-color:#000;
+    color: #fff;
+    border-radius: 9999px;
+    padding: 15px 32px;
+    display: inline-flex;
+    transition: transform 0.2s ease;
+}
+.terms{
+    font-size: 12px;
+    margin-top: 40px;
+}
+.terms p{
+    max-width: 630px;
+    font-family: SpotifyMixUI,CircularSp-Arab,CircularSp-Hebr,CircularSp-Cyrl,CircularSp-Grek,CircularSp-Deva, sans-serif;
+    margin: 0 auto;
+    line-height: 1.6;
+    font-size: 0.72rem;
+}
+.terms p a{
+    text-decoration: underline;
+    color: #000;
+}
+/* soundtrack container */
+.soundtrack_container{
+    background: #fff;
+}
+.soundtrack_container>.container,.questions_container>.container,footer>.container{
+    width: 1170px;
+    padding: 75px 15px;
+    margin: 0 auto;
+}
+.sc_heading{
+    margin-bottom: 72px;
+    text-align: center;
+    line-height: 1.5;
+}
+.sc_heading h2,.qc_heading h2{
+    max-width: 670px;
+    margin: 0 auto;
+    font-size: 40px;
+    line-height:46px;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    font-family: SpotifyMixUI,CircularSp-Arab,CircularSp-Hebr,CircularSp-Cyrl,CircularSp-Grek,CircularSp-Deva, sans-serif;
+}
+.sc_cards{
+    display: flex;
+    justify-content: space-between;
+}
+.sc_card{
+    width: 270px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.sc_img{
+    margin: 0px auto 40px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 142px;
+    height: 142px;
+
+}
+.sc_txt{
+    font-family: SpotifyMixUI,CircularSp-Arab,CircularSp-Hebr,CircularSp-Cyrl,CircularSp-Grek,CircularSp-Deva, sans-serif;
+    text-align: center;
+}
+.sc_p1{
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 21px;
+    padding: 0px;
+    line-height: 1.3em;
+}
+.sc_p2{
+    line-height: 1.5;
+    font-size: 16px;
+    width: 85%;
+    margin:0 auto;
+}

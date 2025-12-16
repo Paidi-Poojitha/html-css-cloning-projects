@@ -1,0 +1,198 @@
+header{
+    background: rgba(55, 61, 73, 0.975);
+    color: #fff;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 3.75em;
+    font-size: 0.9em;
+    z-index: 10000;
+    display: flex;
+    justify-content: space-between;
+}
+.left{
+    margin-top: 0.5em;
+    margin-left: 0.5em;
+    display: flex;
+}
+.left h1{
+    letter-spacing: -0.5px;
+    font-weight: 600;
+    font-size: 1.25em;
+    float: left;
+    height: 2.75em;
+    line-height: 2.75em;
+    margin: 0 1.25em 0 0.5em;
+    margin-top: -4px;
+}
+header ul{
+    display: flex;
+    border: 0.5px solid #676d79;
+    border-radius: 4px;
+}
+.left .actions{
+    height: 2.75em;
+    line-height: 2.7em;
+    font-weight: 600;
+    overflow: hidden;
+    margin-right: 8px;
+}
+.left .actions li{
+    padding: 0 1em;
+    cursor: pointer;
+    height: 2.75em;
+    overflow: hidden; 
+}
+.left .actions>#active{
+    border-color: #676d79;
+    background: #676d79;
+}
+.right{
+    margin-top: 0.5em;
+    margin-right: 0.5em;
+    display: flex;
+    align-items: center;
+}
+.right>a{
+    margin-top: -4px;
+    display: inline-block;
+    border: 1px solid white;
+    height: 2.75em;
+    line-height: 2.7em;
+    padding: 0 1.5em 0 1.5em;
+    border-radius: 4px;
+    margin-left:  0.5em;
+    color: white;
+}
+#download{
+    background-color: #e7746f;
+    border: 1px solid #e7746f;
+}
+#back{
+    border: 1px solid #575d69;
+}
+.right .actions{
+    margin-top: -4px;
+    height: 2.75em;
+    line-height: 2.75em;
+    padding: 0 1em 0 1em;
+    color: #676d79;
+    overflow: hidden;
+}
+.right .actions li{
+    margin-right: 10px;
+}
+#like{
+    color: #fff;
+    background-color: #3286f3;
+    padding: 2px 5px; 
+    border-radius: 4px;
+}
+#post{
+    color: #fff;
+    background-color: #000;
+    padding: 2px 8px; 
+    border-radius: 25px;
+}
+#nav a{
+    color: #fff;
+}
+/* hover actions */
+.left .actions li:hover{
+    background-color: rgba(103, 109, 121, 0.3) ;
+}
+#back:hover{
+    color: #e7746f;
+    border: 1px solid #e7746f;
+}
+#post:hover{
+    background-color: rgba(0,0,0,0.3);
+}
+header ul+ul:hover{
+    border: 0.5px solid #e7746f;
+    background-color: rgba(55, 61, 73, 0.975);
+    background-color: rgba(0,0,0,0.3);
+    i{
+        color: #e7746f;
+    }
+}
+
+/* header bottom */
+.header_btm{
+    margin-top: 54px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 260px;
+    gap: 35px;
+    background-color: #fff;
+}
+.header_btm h1{
+    margin-top: 45px;
+}
+.header_btm h1 a{
+    color: #252122;
+    font-weight: 800;
+}
+.nav_lists{
+    width: 100%;
+}
+.nav_lists>ul{
+    width: 46%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+.nav_lists ul li{
+    font-style: italic;
+    margin: 0 0.35em;
+    padding: 14px;
+    border-radius: 5px;
+}
+.nav_lists a{
+    color: rgba(93, 93, 93, 0.6);
+}
+.nav_lists #active{
+    background: #d52349;
+}
+/* hover effect */
+.nav_lists ul li:hover{
+    background-color: rgba(55, 61, 73, 0.1);
+}
+
+/* hero image */
+.hero_image{
+    height: 420px;
+    background-image: url(../images/hero_image.jpeg);
+    background-position: center;
+    background-size: contain;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.hero_content{
+    height: 150px;
+    width: 45%;
+    background-color: rgba(34, 30, 31, 0.98);
+    padding: 2.5em 5em;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.hero_content h2{
+    color: #fff;
+    font-weight: 700;
+    font-size: 2.2em;
+    margin: -5px 0 0.65em 0;
+}
+.hero_content p{
+    margin-top: -5px;
+    color: #d52349;
+    font-size: 1.3em;
+    font-style: normal;
+}
+

@@ -1,0 +1,19 @@
+.navs ul li:hover {
+    cursor: pointer;
+    color: #1ed760;
+}
+#bar:hover {
+    color: #fff;
+}
+.get_prem a:hover {
+    transform: scale(1.05);
+}
+details:hover summary,details[open] summary {
+    background: #f3f3f3;
+}
+details:hover summary .ques_title,details[open] summary .ques_title {
+    text-decoration: underline;
+}
+footer ul li:hover a,.count_lan a:hover,.footer_btm ul li:hover a{
+    color: #1ed760 !important;
+}

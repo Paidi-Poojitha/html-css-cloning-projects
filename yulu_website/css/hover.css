@@ -1,0 +1,25 @@
+.navbar ul li:hover{
+    a{
+        color: #00dcf7;
+        cursor: pointer;
+    }
+}
+.bullets ul li:hover{
+    color: #071228;
+}
+.wynn_content>button{
+color: #071228;
+}
+.optn {
+    cursor: pointer;
+}
+.optn:hover .optn_con h5 {
+    color: #00dcf7 !important;
+}
+.wynn_content_img button:hover{
+    background-color: #071228;
+    color: #fff;
+}
+.news_card a:hover{
+    box-shadow: -6px 3px 30px -10px #1246661c;
+}

@@ -1,0 +1,112 @@
+footer{
+    color: #546477;
+    background-color: #071228;
+}
+.quick_links,.btn_container,.down_btn_container,.btn_container_socials,.bottom_footer,.copyright_container{
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+.top_footer{
+    padding-bottom: 3rem !important;
+    padding-top: 3rem !important;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+.bottom_footer{
+    border-top: 1px solid rgba(84, 100, 119, .35);
+}
+.tf_row{
+    display: flex;
+}
+.tf_logo{
+    flex: 0 0 16.666667%;
+    max-width: 16.666667%;
+}
+.tf_logo>img{
+    margin-left: 15px;
+    max-width: 115px;
+}
+.tf_links{
+    padding-top: 9px;
+    flex: 0 0 50%;
+    max-width: 50%;
+    display: flex;
+}
+.quick_links{
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+}
+.quick_links ul{
+    padding-left: 0;
+}
+.quick_links ul li,.product_list ul li{
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 1.15rem 0;
+}
+.quick_links ul li a,.product_list ul li a{
+    color: #949cab;
+}
+.product_list{
+    flex: 0 0 25%;
+    max-width: 25%;
+}
+.product_list>h4,.address>h4,.btn_container h4,.btn_container_socials>h4{
+    padding-top: 4px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #546477;
+    margin-bottom: 1.15rem;
+    line-height: 1.2;
+}
+.product_list ul{
+    margin-top: 6px;
+}
+.address{
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    line-height: 1.75;
+    color: #949cab;
+}
+.btn_container{
+    padding-top: 9px;
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+}
+.down_btn_container{
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+.d_btns{
+    display: flex;
+    gap: 20px;
+}
+.d_btns img{
+    max-width: 100%;
+}
+.btn_container_socials{
+    margin-top: 30px;
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+.bcs_links{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.bcs_links a{
+    margin: .5rem;
+}
+.copyright_container{
+    max-width: 1140px;
+    margin: 0 auto;
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+}
+.copyright_container>p{
+    margin-bottom: 1rem;
+}

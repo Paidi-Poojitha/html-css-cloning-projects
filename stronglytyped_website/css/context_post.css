@@ -1,0 +1,147 @@
+.context_post_section>.container{
+    width: 68em;
+    margin-top: 3em;
+    display: flex;
+    /* gap: 50px; */
+}
+.context_section{
+    width: 66.66667%;
+    margin-top: 50px;
+    /* padding: 50px 0 0 50px; */
+}
+.cs_container{
+    margin-bottom: 6em;
+}
+.cs_container+.cs_container{
+    border-top: solid 2px #e5e5e5;
+    box-shadow: inset 0px 8px 0px 0px #fff, inset 0px 10px 0px 0px #e5e5e5;
+    padding-top: 5.5em;
+}
+.context_section h2{
+    font-size: 1.46em;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin: 0 0 1.5em 0;
+    line-height: 1.75em;
+    text-transform: uppercase;
+}
+.context_section h2 a{
+    color: #888;
+    text-decoration: none;
+}
+.context_section h2 a strong{
+    font-weight: 600;
+    color: #666;
+}
+.cs_image_section img{
+    width: 100%;
+    margin: 0 0 3.5em 0;
+    border: solid 6px #ebebeb !important;
+}
+.cs_content_section h3{
+    font-size: 0.9em;
+    letter-spacing: 2px;
+    margin: 0 0 1.25em 0;
+    text-transform: uppercase;
+    color: #888;
+}
+.cs_content_section p,.links_container p{
+    text-align: justify;
+    margin-bottom: 2em; 
+}
+.cs_content_section>a,.note>a,.form_container>a{
+    text-decoration: none;
+    background: #ed786a;
+    color: #fff !important;
+    text-transform: uppercase;
+    border-radius: 4px;
+    box-shadow: 0.125em 0.175em 0 0 rgba(0, 0, 0, 0.125);
+    font-weight: 600;
+    font-size: 0.8em;
+    letter-spacing: 2px;
+    padding: 1em 2em;
+    width: 35%;
+    text-align: center;
+}
+.cs_content_section>a i,.note>a i,.form_container>a i{
+    padding-right: 0.75em;
+    opacity: 0.5;
+}
+.cs_content_section{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.post_section{
+    width: 33.33333%;
+    margin-top: 50px;
+    margin-left: 50px;
+    /* padding: 50px 0 0 50px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.post span{
+    background: #878787;
+    color: #fff;
+    text-transform: uppercase;
+    border-radius: 4px;
+    box-shadow: 0.125em 0.175em 0 0 rgba(0, 0, 0, 0.125);
+    display: inline-block;
+    font-size: 0.8em;
+    letter-spacing: 2px;
+    padding: 0.25em 1em 0.25em 1em;
+    margin: 0 0 2.5em 0;
+}
+.post h3 a,.note h3 a{
+    text-decoration: none;
+    color: #888;
+}
+.post h3,.note h3{
+    font-size: 0.9em;
+    letter-spacing: 2px;
+    margin: 0 0 1.25em 0;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.post p,.note p{
+    text-align: justify;
+    color: #777;
+}
+.post1{
+    border-top: solid 2px #e5e5e5;
+    margin: 2.5em 0 0 0;
+    padding: 2.5em 0 0 0;
+}
+.img_cont img{
+    float: left;
+    margin: 0 1.5em 0.59em 0;
+    margin-top: 0.4em;
+    border: solid 6px #ebebeb !important;
+}
+.img_cont{
+    margin-bottom: 3em;
+}
+.note{
+    margin: 2.5em 0 0 0;
+    padding: 2.5em 0 0 0;
+}
+.note1{
+    border-top: solid 2px #e5e5e5;
+}
+.nt_section{
+    border-top: solid 2px #e5e5e5;
+    box-shadow: inset 0px 8px 0px 0px #fff, inset 0px 10px 0px 0px #e5e5e5;
+    margin: 5em 0 0 0;
+}
+/* hover effects */
+.post h3 a:hover,.note h3 a:hover{
+    color: #ed786a;
+}
+.cs_container h2 a:hover{
+    color: #ed786a;
+    strong{
+        color:#ed786a;
+    }
+
+}

@@ -1,0 +1,127 @@
+.portfolio_blog_container{
+    display: flex;
+    flex-direction: column;
+    background: #f7f7f7
+}
+.p_b_container{
+    margin-top: 65px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.p_b_container h2{
+    position: relative;
+    display: inline;
+    margin: 0;
+    padding: 0 1em 0 1em;
+    color: #252122;
+}
+.p_b_container h2::before{
+    display: block;
+    left: 0px;
+    content: "";
+    height: 1px;
+    background-color: #ccc;
+    width: 460px;
+    top: 12px;
+    position: absolute;
+    left: -462px;
+}
+.p_b_container h2::after{
+    display: block;
+    content: "";
+    height: 1px;
+    background-color: #ccc;
+    width: 460px;
+    top: 12px;
+    position: absolute;
+    right: -462px;
+}
+.portfolio_cards{
+    margin-top: 45px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.p_card{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid;
+    height: 575px;
+    background: #ffffff;
+    border-color: transparent;
+    border-bottom: solid 1px #ccc;
+    width: 340px;
+    overflow: hidden;
+}
+.p_image img{
+    height: 240px;
+    width: 100%;
+}
+.p_content{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 2.75em 1.75em 2.75em 1.75em;
+}
+.p_content h3,.b_content h3{
+    font-size: 1.35em;
+    color: #252122;
+    font-weight: 700;
+}
+.p_content p,.b_content p{
+    line-height: 24px;
+    font-size: 15px;
+    color: #5d5d5d;
+}
+.p_content a,.b_content a{
+    background: #252122;
+    border-radius: 5px;
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 1.1em;
+    padding: 0.65em 1.5em;
+    width: 65%;
+}
+.blog_cards{
+    margin-top: 45px;
+    width: 100%;
+    display: flex;
+    gap: 50px;
+    margin-bottom: 65px;
+
+}
+.blog_card{
+    flex: 1;
+    background-color: #ffffff;
+    border-bottom: solid 1px #ccc;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.blog_card img{
+    height: 240px;
+    width: 100%;
+}
+.b_content{
+    margin: 3em 1.5em;
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+.blog_card ul{
+    display: flex;
+    gap: 15px;
+}
+.b_content h3+p{
+    position: relative;
+    top: -35px;
+    font-style: italic;
+}
+.b_content h3+p+p{
+    margin-top: -40px;
+}
+
+

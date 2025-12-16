@@ -1,0 +1,39 @@
+@import url("./header.css");
+@import url("./global_container.css");
+@import url("./experience_container.css");
+@import url("./power_container.css");
+@import url("./footer.css");
+body{
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    font-family: 'Gentona Book',sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    background-color: #fff;
+    color: #333;
+    overflow-y: scroll;
+}
+@font-face {
+  font-family: 'Gentona Book';
+  src: url('path/to/GentonaBook.woff2') format('woff2'),
+       url('path/to/GentonaBook.woff') format('woff');
+  font-weight: normal; /* Or specify a specific weight if Gentona Book has a distinct weight */
+  font-style: normal;
+  font-display: swap; /* Improves performance by displaying a fallback font while Gentona Book loads */
+}
+ul{
+    list-style: none;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+/* main{
+    border: 2px solid blue;
+} */
+.container{
+    /* border: 2px solid gold; */
+    width: 910px;
+    margin: 0 auto;
+}

@@ -1,0 +1,118 @@
+footer{
+    padding: 80px 0 50px;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+footer>.container{
+    padding: 0 12px;
+    font-size: 16px;
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    display: flex;
+}
+.logo_links{
+    display: flex;
+    width: 75%;
+    flex-direction: row;
+    justify-content: space-between;
+    flex: 0 0 auto;
+
+}
+.logo_links .logo{
+    padding: 0 15px 0 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 346px;
+}
+.logo_links .logo span{
+    height: 32px;
+    width: 118px;
+}
+.logo_links .logo span svg{
+    width: 100%;
+    height: 100%;
+}
+.links{
+    width: 77%;
+    flex: 0 0 auto;
+    display: flex;
+}
+.links ul{
+    padding: 0 20px;
+    flex: 1 0;
+}
+.links ul h2{
+    margin: 0;
+    padding-bottom: 16px;
+    color: #919496;
+    font-size: 12px;
+    font-weight: 900;
+    line-height: 1.4;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+.logo_links ul li{
+    padding-bottom: 16px;
+}
+.links ul li a{
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #fff;
+    cursor: pointer;
+}
+.socials{
+    padding: 0 15px 0 32px;
+}
+.socials ul{
+    display: flex
+}
+.socials ul li{
+    margin-right: 24px;
+    border-radius: 50%;
+    background-color: #222326;
+    width: 54px;
+    height: 54px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.socials ul li i{
+    color: #fff;
+    font-size: 25px;
+}
+.footer_btm{
+    width: 1170px;
+    margin: 0 auto;
+}
+.count_lan{
+    margin: 0 15px;
+    display: flex;
+    justify-content: flex-end;
+}
+.count_lan a,.bottom_links ul li a{
+    padding-bottom: 16px !important;
+    font-size: 12px;
+    color: #919496 !important;
+}
+.bottom_links{
+    display: flex;
+    justify-content: space-between;
+}
+.bottom_links ul{
+    margin: 0 45px 0 0;
+    padding: 0 0 0 16px;
+    display: flex;
+}
+.bottom_links ul li{
+    margin-right: 24px;
+    color: #919496;
+}
+.bottom_links span{
+    padding: 0 15px 0 32px;
+    font-size: 12px;
+    color: #919496;
+}
